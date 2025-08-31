@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1756562086864,
+      "tag": "0000_skinny_madame_web",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1756563212190,
+      "tag": "0001_late_masked_marvel",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1756569942709,
+      "tag": "0002_bizarre_blindfold",
+      "breakpoints": true
+    }
+  ]
+}
